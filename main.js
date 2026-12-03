@@ -10,7 +10,7 @@ function skrypt() {
     }
 
     let obraz = document.createElement("img");
-    obraz.src = nazwaPliku;
+    obraz.src = " Happy-Gonga.github.io/" + nazwaPliku;
     let akapitKopie = document.createElement("p");
     akapitKopie.innerHTML = "Liczba kopii: " + liczbaKopii;
     let akapitCena = document.createElement("p");
